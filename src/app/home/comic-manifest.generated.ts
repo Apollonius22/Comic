@@ -78,4 +78,11 @@ export const COMIC_CHAPTERS: readonly ComicChapterDefinition[] = [
     lastPage: 9,
     pageCount: 10,
   },
+  {
+    folder: 'chapter11',
+    title: 'Chapter 11',
+    firstPage: 0,
+    lastPage: 10,
+    pageCount: 11,
+  },
 ];
